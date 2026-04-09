@@ -1,62 +1,65 @@
-# 4T — Framework Xây dựng Thương hiệu Cá nhân
+# 4T — Roadmap Xây dựng Thương hiệu Cá nhân
 
-## Công thức cốt lõi
-**4T = Tài năng → Tín nhiệm → Tiếng tăm → Tài chính**
+> **Framework tổng thể định hình lộ trình từ một người vô danh trở thành chuyên gia có sức ảnh hưởng và khả năng thương mại hóa bền vững.**
 
-> **(T1 + T2) × T3 = Kết quả** — Tiếng tăm là phép nhân. Nếu T1 (Tài năng) + T2 (Tín nhiệm) âm, T3 (Tiếng tăm) càng lớn càng nguy hiểm.
+## Tổng quan
 
-Thương hiệu cá nhân thực chất là **Xây dựng mối quan hệ có chủ đích**. Dù là nhân viên, sếp, chuyên gia hay chủ doanh nghiệp, ai cũng cần xây dựng mối quan hệ bền vững.
+4T là tên gọi tắt của 4 giai đoạn quan trọng trong hành trình xây dựng thương hiệu cá nhân: **Tài năng → Tín nhiệm → Tiếng tăm → Tài chính**.
 
----
+Điểm đặc biệt của framework này nằm ở mối quan hệ nhân quả:
+- Tài năng và Tín nhiệm là **Nền móng (T1 + T2)**.
+- Tiếng tăm là **Phép nhân (T3)**.
+- Tài chính là **Kết quả (T4)**.
 
-## T1 — Tài năng (Talent)
-**Định nghĩa:** Năng lực mà thông qua đó bạn **mang được giá trị cho người khác**.
-
-Đánh giá tài năng bằng framework **POWER**:
-- **P**roficiency (Thành thạo): Có học hành bài bản? Kiến thức, kỹ năng?
-- **O**riginal (Sản phẩm gốc): Có Framework, sách, khóa học... do mình tạo ra?
-- **W**isdom (Khôn ngoan): Giải quyết vấn đề sáng tạo, hiệu quả?
-- **E**ngage (Thực thi): Nói được làm được, cam kết kết quả?
-- **R**ecommend (Được đề xuất): Có được người khác đánh giá cao và giới thiệu?
+> **Công thức:** (T1 + T2) × T3 = Kết quả. Nếu nền móng (T1 + T2) âm, Tiếng tăm (T3) càng lớn sẽ càng đẩy nhanh quá trình sụp đổ.
 
 ---
 
-## T2 — Tín nhiệm (Trust)
-**Định nghĩa:** Được người khác dành niềm tin — cảm giác **an toàn** khi làm việc với bạn.
+## Các thành phần
 
-Xây dựng qua hệ thống hành vi: **Nói · Làm · Không nói · Không làm · Người khác nói**.
+### T1: Tài năng (Talent)
+Năng lực cốt lõi mà thông qua đó bạn mang lại giá trị cho người khác.
+- **Ví dụ:** Kỹ năng viết lách, tư vấn chiến lược, thiết kế, hay khả năng kết nối.
+- **Câu hỏi tự đánh giá:** Nếu không dùng chức danh hiện tại, giá trị thực sự bạn đem lại cho thị trường là gì?
 
-> Tín nhiệm bị thử thách mạnh nhất khi gặp khủng hoảng. Người uy tín không cần luôn đúng, nhưng phải **nhất quán** và **biết nhận trách nhiệm**.
+### T2: Tín nhiệm (Trust)
+Sự tin tưởng mà người khác dành cho bạn. Được xây dựng qua sự nhất quán giữa lời nói và hành động.
+- **Ví dụ:** Hoàn thành công việc đúng hạn, giữ lời hứa, minh bạch trong các mối quan hệ.
+- **Câu hỏi tự đánh giá:** Những người từng làm việc với bạn có sẵn sàng giới thiệu bạn cho người khác không?
 
----
+### T3: Tiếng tăm (Traction)
+Mức độ phủ sóng và khả năng thu hút sự chú ý của đối tượng mục tiêu.
+- **Ví dụ:** Lượt theo dõi trên mạng xã hội, tần suất xuất hiện trên báo chí, diễn giả tại các sự kiện.
+- **Câu hỏi tự đánh giá:** Khi cần giải quyết vấn đề thuộc chuyên môn của bạn, đối tượng mục tiêu có nghĩ đến bạn ngay không?
 
-## T3 — Tiếng tăm (Traction)
-**Định nghĩa:** Biết · Nhớ · Hiểu · Tin · Yêu — theo đúng thứ tự này.
-
-Hai yếu tố cốt lõi của Tiếng tăm:
-1. **Kênh truyền thông:** Sở hữu cá nhân (Owned) + Lan tỏa từ người khác (Earned).
-2. **Nội dung:** Kết hợp giữa gây chú ý (thu hút) và mang giá trị thực (giữ chân).
-
----
-
-## T4 — Tài chính (Transact)
-**Định nghĩa:** Monetize (Kiếm tiền) từ tên tuổi và quan trọng nhất là **tái đầu tư** vào T1, T2, T3.
-
-Thiết kế sản phẩm theo mô hình **ABC**:
-- **A (Alone):** Sản phẩm đại trà, dùng một mình (sách, video khóa học).
-- **B (Beside):** Sản phẩm đồng hành, coaching nhóm.
-- **C (Complete):** Giải pháp trọn gói, Done-for-you (tư vấn chuyên sâu).
+### T4: Tài chính (Transact)
+Khả năng chuyển đổi giá trị thương hiệu thành thu nhập và tái đầu tư cho 3 chữ T trước.
+- **Ví dụ:** Bán khóa học, thù lao tư vấn, hợp đồng quảng cáo.
+- **Câu hỏi tự đánh giá:** Mô hình kinh doanh dựa trên thương hiệu của bạn có bền vững và có thể mở rộng không?
 
 ---
 
-## Vòng lặp 4T
-```mermaid
-graph LR
-    T1[Tài năng] --> T2[Tín nhiệm]
-    T2 --> T3[Tiếng tăm]
-    T3 --> T4[Tài chính]
-    T4 -.-> |Tái đầu tư| T1
-```
+## Cách áp dụng
+
+### Bước 1: Xây móng (Tháng 1-3)
+Tập trung vào T1 & T2. Định vị rõ mình giỏi nhất điều gì và bắt đầu xây dựng uy tín trong những nhóm nhỏ.
+
+### Bước 2: Khuếch đại (Tháng 3-6)
+Sử dụng các kênh truyền thông để tăng T3. Lưu ý chỉ làm điều này khi đã chắc chắn về T1 và T2.
+
+### Bước 3: Thương mại hóa (Tháng 6+)
+Triển khai mô hình ABC để tối ưu hóa T4 và dùng nguồn lực đó để học thêm (T1), làm từ thiện hoặc gia tăng uy tín (T2) và quảng bá mạnh hơn (T3).
 
 ---
-*Nguồn: Sellator Knowledge System | Hạ Hồng Việt*
+
+## Ví dụ thực tế
+Một Content Creator bắt đầu bằng việc viết blog chuyên sâu về Marketing (T1), luôn phản hồi bình luận và hỗ trợ độc giả tận tình (T2). Sau đó, họ xây dựng kênh TikTok chia sẻ kiến thức để thu hút 100k fans (T3). Cuối cùng, họ ra mắt khóa học và sách (T4).
+
+---
+
+## Template/Công cụ
+- [ ] [4T Self-Audit Checklist](../resources/checklists/weekly-brand-review.md)
+- [ ] Mô hình [ABC Product Design](4T-framework.md#t4-tai-chinh)
+
+---
+*Framework này là một phần của hệ thống kiến thức [Sellator](https://sellator.vn)*

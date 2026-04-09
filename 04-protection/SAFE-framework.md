@@ -1,47 +1,69 @@
-# SAFE — Framework Dự phòng và Xử lý Khủng hoảng
+# SAFE — Framework Dự phòng & Xử lý Khủng hoảng
 
-**SAFE** là framework tập trung vào việc bảo vệ uy tín và xây dựng các rào chắn rủi ro cho cá nhân và thương hiệu.
+> **Hệ thống cảnh báo sớm và xử lý sự cố giúp bảo vệ thương hiệu cá nhân của bạn trước những rủi ro truyền thông không đáng có.**
 
-> *"Mất 20 năm xây dựng danh tiếng, chỉ cần 5 phút để phá hủy."* — Warren Buffett
+## Tổng quan
+
+Khủng hoảng truyền thông với cá nhân thường đến từ sự bất ngờ và mất kiểm soát. Framework SAFE được thiết kế để một người có thể bình tĩnh dò tìm rủi ro, phân tích tình hình và đưa ra phản hồi nhân văn, hiệu quả nhất.
+
+Triết lý của SAFE là: **"Nhìn nhận vấn đề bằng con mắt của nạn nhân và giải quyết bằng thái độ của người có trách nhiệm."**
 
 ---
 
-## Các bước của SAFE Framework
+## Các thành phần
 
 ### S — Scan (Dò tìm)
-Phát hiện sớm để dập tắt ngay từ đầu.
-- **Kênh:** Mạng xã hội, báo chí, cộng đồng, inbox, đội ngũ.
-- **Công cụ:** Google Alerts, lắng nghe thủ công từ các mối quan hệ thân cận.
+Thiết lập hệ thống lắng nghe cộng đồng và bản thân.
+- **Hành động:** Sử dụng Google Alerts, theo dõi các group cộng đồng trong ngành, lắng nghe phản hồi từ khách hàng và nhân viên.
+- **Câu hỏi:** Có dấu hiệu nào của một sự bất mãn đang âm ỉ không?
 
 ### A — Analyze (Phân tích)
-Không phải lùm xùm nào cũng cần phản hồi. Cần đánh giá qua 5 tiêu chí:
-1. **Nguồn gốc:** Tin từ đâu? Ai là người phát tán?
-2. **Độ chính xác:** Tin thật hay tin giả?
-3. **Lan truyền:** Tốc độ chia sẻ thế nào?
-4. **Nạn nhân:** Có ai bị thiệt hại không? Cảm xúc của họ ra sao?
-5. **Yếu tố nhạy cảm:** Có vi phạm pháp lý, đạo đức hay văn hóa không?
+Đánh giá mức độ nghiêm trọng trước khi phản ứng. Không phải mọi "lùm xùm" đều cần lên tiếng.
+- **Hành động:** Thống kê mức độ lan truyền, xác định ai là nạn nhân, kiểm tra tính đúng đắn của thông tin.
+- **Thang điểm:** Sử dụng [Bảng chấm điểm rủi ro](#-bang-cham-diem-rui-ro) (1-25 điểm).
 
 ### F — Frame (Định khung)
-Xây dựng thông điệp phản hồi, lấy nạn nhân làm trung tâm. **La bàn 4 điểm:**
-- Nhận trách nhiệm.
-- Thấu cảm nạn nhân.
-- Khắc phục & Bồi thường.
-- Ngăn tái diễn.
+Xây dựng thông điệp phản hồi lấy nạn nhân làm trung tâm.
+- **Hành động:** Sử dụng **La bàn 4 điểm**: Nhận trách nhiệm → Thấu cảm nạn nhân → Khắc phục & Bồi thường → Cam kết ngăn tái diễn.
+- **Công thức:** Xin lỗi đầy đủ 6 phần (Không dùng từ "nhưng/tuy nhiên").
 
-### E — Evolve (Phục hồi)
-Biến vết thương thành dấu ấn trưởng thành và nâng cấp hệ thống vận hành.
-- **Lộ trình:** Đền bù hoàn tất trong 0-90 ngày → Chứng minh thay đổi sau 6 tháng → Báo cáo tổng kết bài học sau 1 năm.
+### E — Evolve (Cải thiện)
+Biến biến cố thành cơ hội để trưởng thành và nâng cấp hệ thống.
+- **Hành động:** Hoàn tất các cam kết sửa sai, công khai lộ trình thay đổi, tích hợp bài học vào vận hành cá nhân/doanh nghiệp.
 
 ---
 
-## 7 Điều tối kỵ khi gặp khủng hoảng
-1. Không phản hồi hoặc im lặng quá lâu.
-2. Đổ lỗi cho người khác, hoàn cảnh.
-3. Xin lỗi nửa vời ("nhưng", "tuy nhiên").
-4. Phản ứng gay gắt, mất kiểm soát cảm xúc.
-5. Xóa bài, khóa bình luận không lý do.
-6. Hứa nhiều không thực hiện.
-7. Quay lại hoạt động như không có gì xảy ra.
+## Cách áp dụng
+
+1. **Giai đoạn bình thường:** Tập trung vào **S** (Scan). Luôn để chuông báo cháy ở trạng thái sẵn sàng.
+2. **Giai đoạn chớm sự cố:** Kích hoạt **A** (Analyze) để biết nên Im lặng, Giải thích hay Xin lỗi.
+3. **Giai đoạn xử lý:** Dùng **F** (Frame) để viết thông điệp. Đừng để cái tôi lấn át sự thấu cảm.
+4. **Giai đoạn phục hồi:** Thực hiện **E** (Evolve) để lấy lại niềm tin từ nhóm trung lập.
 
 ---
-*Nguồn: Sellator Knowledge System | Sách: "Xây 1 Đời Sập 1 Đêm" | Hạ Hồng Việt*
+
+## 🔥 Bảng chấm điểm rủi ro
+| Điểm | Mức độ | Hành động đề xuất |
+|---|---|---|
+| 5-8 | Nhẹ | Theo dõi, phản hồi nội bộ hoặc ngắn gọn nếu cần. |
+| 9-12 | Trung bình | Giải thích công khai, đính chính thông tin nhanh. |
+| 13-16 | Cao | Xin lỗi công khai, đưa ra phương án khắc phục ngay. |
+| 17-25 | Khẩn cấp | Ngừng mọi hoạt động, xử lý pháp lý & bồi thường triệt để. |
+
+---
+
+## Ví dụ thực tế
+Một chuyên gia đào tạo bị tố cáo nội dung khóa học có sai sót về số liệu. 
+- **Scan:** Phát hiện bài đăng trong group chuyên môn.
+- **Analyze:** Thông tin đúng, ảnh hưởng đến uy tín chuyên môn (14 điểm).
+- **Frame:** Đăng bài nhận lỗi, xác định rõ số liệu đúng, tặng lại tài liệu cập nhật cho học viên cũ.
+- **Evolve:** Thiết lập quy trình kiểm duyệt nội dung kỹ hơn trước khi xuất bản.
+
+---
+
+## Template/Công cụ
+- [ ] [Crisis Response Checklist](../resources/templates/crisis_response_checklist.md)
+- [ ] Mẫu kịch bản phản hồi (Frame template)
+
+---
+*Nguồn: Sách "Xây 1 Đời Sập 1 Đêm" | Hạ Hồng Việt*
