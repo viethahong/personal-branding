@@ -7,6 +7,19 @@ related: "[[4T]], [[Sellator-Overview]]"
 ---
 # POWER — Đánh giá Tài năng
 **P**roficiency (Thành thạo) · **O**riginal (Sản phẩm gốc) · **W**isdom (Khôn ngoan) · **E**ngage (Thực thi) · **R**ecommend (Được đề xuất)
+
+```mermaid
+graph TD
+    P["P: Proficiency (Thành thạo)"]
+    O["O: Original (Sản phẩm gốc)"]
+    W["W: Wisdom (Khôn ngoan)"]
+    E["E: Engage (Thực thi)"]
+    R["R: Recommend (Được đề xuất)"]
+    
+    P & O & W & E & R --- C((Tài năng))
+
+    style C fill:#f0f7ff,stroke:#0056b3,stroke-width:2px
+```
 > Tài năng = năng lực mang giá trị cho người khác. Không phải ai cũng có tài năng được công nhận, dù ai cũng có nhiều kỹ năng.
 
 | Chữ | Câu hỏi đánh giá |

@@ -6,6 +6,26 @@
 
 4T là tên gọi tắt của 4 giai đoạn quan trọng trong hành trình xây dựng thương hiệu cá nhân: **Tài năng → Tín nhiệm → Tiếng tăm → Tài chính**.
 
+```mermaid
+graph LR
+    subgraph Foundation ["Nền móng"]
+        T1["T1: Tài năng (Talent)"]
+        T2["T2: Tín nhiệm (Trust)"]
+    end
+    
+    T3["T3: Tiếng tăm (Traction)"]
+    T4["T4: Tài chính (Transact)"]
+    
+    T1 & T2 --> F["(T1 + T2)"]
+    F -->|x T3: Hệ số nhân| T4
+    T4 -.->|Tái đầu tư| T1
+    T4 -.->|Tái đầu tư| T2
+    T4 -.->|Tái đầu tư| T3
+
+    style Foundation fill:#f9f9f9,stroke:#333,stroke-dasharray: 5 5
+    style T4 fill:#fff4dd,stroke:#d4a017,stroke-width:2px
+```
+
 Điểm đặc biệt của framework này nằm ở mối quan hệ nhân quả:
 - Tài năng và Tín nhiệm là **Nền móng (T1 + T2)**.
 - Tiếng tăm là **Phép nhân (T3)**.

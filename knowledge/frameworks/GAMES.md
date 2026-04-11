@@ -11,6 +11,22 @@ related: "[[4T]], [[RARE]], [[BUY]], [[Sellator-Overview]]"
 ## Công thức
 **G**enius (Nguồn lực) → **A**ttacker (Đối thủ) → **M**arket (Thị trường) → **E**nd (Mục tiêu) → **S**tart (Thực thi)
 
+```mermaid
+graph LR
+    G["G: Genius (Nguồn lực)"] --> A["A: Attacker (Đối thủ)"]
+    A --> M["M: Market (Thị trường)"]
+    M --> E["E: End (Mục tiêu)"]
+    E --> S["S: Start (Thực thi)"]
+    
+    subgraph Iteration ["Vòng lặp tối ưu"]
+        S -.->|Lấy dữ liệu| G
+    end
+
+    style G fill:#f0f7ff,stroke:#0056b3,stroke-width:2px
+    style S fill:#f0fff0,stroke:#28a745,stroke-width:2px
+    style E fill:#fff4dd,stroke:#d4a017,stroke-width:2px
+```
+
 > 4T là phiên bản GAMES cho thương hiệu cá nhân. GAMES là framework chiến lược phổ quát cho mọi lĩnh vực.
 
 **Thứ tự hỏi thực tế:** E sơ bộ → G → A → M → E chính thức → S

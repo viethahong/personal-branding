@@ -13,6 +13,19 @@ Không phải kỹ năng nào cũng được coi là tài năng cho tới khi n�
 | **E** | **E**ngage (Thực thi) | Những gì bạn nói, bạn có làm được không? Bạn có cam kết kết quả? |
 | **R** | **R**ecommend (Được đề xuất) | Bạn có được người khác tích cực đánh giá tốt và giới thiệu cho người mới không? |
 
+```mermaid
+graph TD
+    P["P: Proficiency (Thành thạo)"]
+    O["O: Original (Sản phẩm gốc)"]
+    W["W: Wisdom (Khôn ngoan)"]
+    E["E: Engage (Thực thi)"]
+    R["R: Recommend (Được đề xuất)"]
+    
+    P & O & W & E & R --- C((Tài năng))
+
+    style C fill:#f0f7ff,stroke:#0056b3,stroke-width:2px
+```
+
 ---
 
 ## Cách áp dụng POWER

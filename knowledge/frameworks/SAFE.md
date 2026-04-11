@@ -19,6 +19,24 @@ Khủng hoảng = **Bất ngờ** + Thông tin **Tiêu cực** + Lan truyền **
 
 ## Mô hình SAFE
 
+```mermaid
+graph TD
+    S["S: Scan (Dò tìm)"] --> A["A: Analyze (Phân tích)"]
+    A --> F["F: Frame (Định khung)"]
+    F --> E["E: Evolve (Phục hồi)"]
+    E --> S
+    
+    S -.-> S1["Lắng nghe chủ động"]
+    A -.-> A1["Phân tích đa chiều"]
+    F -.-> F1["Phản hồi nhân văn"]
+    E -.-> E1["Trưởng thành sau biến cố"]
+
+    style S fill:#fff0f0,stroke:#ffcccb,stroke-width:2px
+    style A fill:#f0f0ff,stroke:#ccccff,stroke-width:2px
+    style F fill:#f0fff0,stroke:#ccffcc,stroke-width:2px
+    style E fill:#fffcf0,stroke:#fff4cc,stroke-width:2px
+```
+
 ### S — Scan (Dò tìm)
 Phát hiện sớm = dập được. Giống hệ thống báo cháy — chuông kêu sớm còn cơ hội dập.
 

@@ -8,6 +8,21 @@ related: "[[5T]], [[5E]], [[BUY]], [[Sellator-Overview]]"
 # VALUE — Giá trị cho Khách hàng
 **V**exaty (Chữa lành nỗi đau) · **A**spire (Đạt khao khát) · **L**iability (Hoàn thành trách nhiệm) · **U**rgent (Giảm thời gian chờ) · **E**xpect (Đạt kỳ vọng người khác)
 
+```mermaid
+mindmap
+  root((VALUE))
+    Vexaty
+      Chữa lành nỗi đau
+    Aspire
+      Đạt khao khát
+    Liability
+      Trách nhiệm & Deadline
+    Urgent
+      Giải quyết nhanh
+    Expect
+      Kỳ vọng người khác
+```
+
 **Mục đích:** Giữ chân người xem (Giai đoạn 2 sau [[5T]]) · Thiết kế sản phẩm · Xây tín nhiệm.
 
 | Chữ | Câu hỏi cốt lõi |

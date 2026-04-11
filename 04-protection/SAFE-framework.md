@@ -6,6 +6,31 @@
 
 Khủng hoảng truyền thông với cá nhân thường đến từ sự bất ngờ và mất kiểm soát. Framework SAFE được thiết kế để một người có thể bình tĩnh dò tìm rủi ro, phân tích tình hình và đưa ra phản hồi nhân văn, hiệu quả nhất.
 
+```mermaid
+graph TD
+    S["S: Scan (Dò tìm)"] --> A["A: Analyze (Phân tích)"]
+    A --> F["F: Frame (Định khung)"]
+    F --> E["E: Evolve (Cải thiện)"]
+    E --> S
+    
+    subgraph Actions ["Hành động"]
+        S1["Lắng nghe & Hệ thống cảnh báo"]
+        A1["Đánh giá mức độ & Thang điểm"]
+        F1["Thông điệp & La bàn 4 điểm"]
+        E1["Sửa sai & Nâng cấp hệ thống"]
+    end
+    
+    S -.-> S1
+    A -.-> A1
+    F -.-> F1
+    E -.-> E1
+
+    style S fill:#fff0f0,stroke:#ffcccb,stroke-width:2px
+    style A fill:#f0f0ff,stroke:#ccccff,stroke-width:2px
+    style F fill:#f0fff0,stroke:#ccffcc,stroke-width:2px
+    style E fill:#fffcf0,stroke:#fff4cc,stroke-width:2px
+```
+
 Triết lý của SAFE là: **"Nhìn nhận vấn đề bằng con mắt của nạn nhân và giải quyết bằng thái độ của người có trách nhiệm."**
 
 ---
